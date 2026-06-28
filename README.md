@@ -1,4 +1,3 @@
-# Global-Ecommerce-Sales-Dashboard
 
 ## Live Interactive Dashboard
 👉 **[Launch Interactive Tableau Dashboard](https://public.tableau.com/app/profile/g.nikhila/viz/GlobalE-CommerceSalesProductPerformanceDashboard/Dashboard1)**
